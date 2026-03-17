@@ -5,19 +5,19 @@
         Console.WriteLine(" universitetin idare etme sistemi \n");
 
         // 1. telebelerin yaradaq
-        Student student1 = new Student("Fuad", "Movsumov", 20, "ali@edu.az", "S001", "10101", "İT", 88.5, 2);
+        Student student1 = new Student("Fuad", "Movsumov", 20, "fuadcode@edu.az", "S001", "10101", "İT", 88.5, 2);
         Student student2 = new Student("Aydan", "Alakbarova", 21, "aydan" +
             "@edu.az", "S002", "10102", "Tarix", 92.0, 3);
         Student student3 = new Student("Orxan", "Aliyev", 19, "orxan@edu.az", "S003", "10103", "Kompüter Elmləri", 68.5, 1);
 
         // 2.muellimleri yaradaq
         Teacher teacher1 = new Teacher("Cavid", "Huseynov", 45, "cavid@edu.az", "T001", "Proqramlaşdırma", "C#", 800m, 15);
-        Teacher teacher2 = new Teacher("Leyla", "Quliyeva", 35, "leyla@edu.az", "T002", "Riyaziyyat", "Ali Riyaziyyat", 700m, 8);
+        Teacher teacher2 = new Teacher("Leyla", "Quliyeva", 35, "leyla@edu.az", "T002", "Riyaziyyat", "diskret Riyaziyyat", 700m, 8);
 
         // 3. 
         Administrator admin = new Administrator("Reşad", "Nebiyev", 50, "admin@edu.az", "A001", "Dekan", "İT Fakültəsi", 5);
 
-        // -melumlari gosterek ve yaradaq
+        // -melumlari gosterek ve yaradiriq
 
         Console.WriteLine("telebeler");
         student1.ShowStudentInfo();
@@ -40,7 +40,10 @@
         Console.WriteLine("idareci");
         admin.ShowAdminInfo();
 
-        // Admin vastesiynen telebeye icaze verir
+        // 5 Admin vastesiynen telebeye icaze verik
+
+
+
         admin.GrantAccess(student1);
 
         
@@ -52,6 +55,6 @@
         Console.WriteLine($"umumi teqaud xerci: {totalScholarship} AZN");
         Console.WriteLine($"umimi maas xerci: {totalSalary} AZN");
 
-        Console.ReadLine(); // 
+        Console.ReadLine(); 
     }
 }

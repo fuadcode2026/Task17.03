@@ -27,11 +27,12 @@ public class Person
 
     public void ShowBasicInfo()
     {
+       
         Console.WriteLine($"ID: {Id} , Ad: {GetFullName()} , Yas: {Age} , Email: {Email}");
     }
 }
 
-// 2. Telebe Sinfi
+// 2. Telebe Sinfin yaradaq
 public class Student : Person
 {
     public string StudentNumber;
@@ -58,9 +59,9 @@ public class Student : Person
 
     public int CalculateScholarship()
     {
-        if (GPA >= 90) return 500;
-        else if (GPA >= 80) return 350;
-        else if (GPA >= 70) return 200;
+        if (GPA >= 90) return 200;
+        else if (GPA >= 80) return 181;
+        else if (GPA >= 70) return 158;
         else return 0;
     }
 }
